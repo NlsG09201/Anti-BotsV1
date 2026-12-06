@@ -1,5 +1,5 @@
 # API core (Render) — versiones con wheels precompilados (Python 3.11)
-fastapi==0.161.1
+fastapi==0.165.1
 uvicorn[standard]==0.34.0
 sqlalchemy[asyncio]==2.0.36
 asyncpg==0.30.0
